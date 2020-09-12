@@ -10,4 +10,6 @@ ADD answer_code varchar(32) NOT NULL DEFAULT '' COMMENT 'Khóa lấy câu trả 
 ADD INDEX answer_ip (answer_ip),
 ADD INDEX secret_code (secret_code),
 ADD INDEX answer_code (answer_code);
+
+ALTER TABLE `nv4_vi_nvform` ADD `export_handler` VARCHAR(100) NOT NULL DEFAULT '' COMMENT 'Trình xử lý xuất kết quả ngoài site' AFTER `status`;
 ```
