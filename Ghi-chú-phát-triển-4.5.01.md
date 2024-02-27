@@ -1,3 +1,8 @@
+### Gửi email sau khi trả lời biểu mẫu
+```sql
+ALTER TABLE `nv4_vi_nvform` ADD `sendmail` TINYINT(1) NOT NULL DEFAULT '0' COMMENT '1 thì gửi email cho user sau khi trả lời biểu mẫu' AFTER `export_handler`;
+```
+
 ### Cho phép đính kèm nhiều file 
 
 **Sửa themes/theme-cua-ban/css/nvform.css**
